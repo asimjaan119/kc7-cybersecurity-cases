@@ -33,3 +33,9 @@ Certificates from the KC7 Security Analyst program.
 | Case 2: KQL 201 | [View Certificate](Security-Analyst-III/KC7-2nd-Case-KQL-201.pdf) |
 | Case 3: Critical Compromise | [View Certificate](Security-Analyst-III/KC7-3rd-Case-Critical-Compromise.pdf) |
 | Case 4: KQL 301 | [View Certificate](Security-Analyst-III/KC7-4th-Case-KQL-301.pdf) |
+
+## Case investigation Screenshot
+
+<p align="left">
+<img src="case-screenshot.png" width="700">
+</p>
